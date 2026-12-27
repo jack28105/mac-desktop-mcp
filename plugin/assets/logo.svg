@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <!-- Smooth macOS-inspired deep ocean to indigo gradient -->
+    <linearGradient id="bgGrad" x1="14" y1="12" x2="114" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="48%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+
+    <!-- Subtle top glass highlight -->
+    <linearGradient id="glassHighlight" x1="64" y1="12" x2="64" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.0"/>
+    </linearGradient>
+
+    <!-- Inner dark glass screen surface -->
+    <linearGradient id="screenGrad" x1="28" y1="30" x2="100" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#1E1B4B" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <!-- AI sparkle warm-cyan glow -->
+    <linearGradient id="sparkleGrad" x1="42" y1="48" x2="66" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="100%" stop-color="#A5B4FC"/>
+    </linearGradient>
+
+    <!-- Soft drop shadow for cursor -->
+    <filter id="cursorShadow" x="48" y="46" width="52" height="58" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#020617" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Outer squircle badge (~10% safe margin: 12..116) -->
+  <rect x="12" y="12" width="104" height="104" rx="26" fill="url(#bgGrad)"/>
+  <rect x="12" y="12" width="104" height="104" rx="26" fill="url(#glassHighlight)"/>
+  <rect x="12.75" y="12.75" width="102.5" height="102.5" rx="25.25" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1.5"/>
+
+  <!-- Minimal macOS window frame -->
+  <rect x="25" y="29" width="78" height="58" rx="11" fill="url(#screenGrad)" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <!-- macOS window traffic-light dots -->
+  <circle cx="34.5" cy="38" r="2.6" fill="#FB7185"/>
+  <circle cx="43" cy="38" r="2.6" fill="#FBBF24"/>
+  <circle cx="51.5" cy="38" r="2.6" fill="#34D399"/>
+
+  <!-- Subtle dock / stand bar below window -->
+  <rect x="47" y="94" width="34" height="5.5" rx="2.75" fill="#FFFFFF" fill-opacity="0.82"/>
+
+  <!-- AI 4-point sparkle inside screen (left-center) -->
+  <path d="M51 49 C51.9 56.2 54.8 59.1 62 60 C54.8 60.9 51.9 63.8 51 71 C50.1 63.8 47.2 60.9 40 60 C47.2 59.1 50.1 56.2 51 49 Z" fill="url(#sparkleGrad)"/>
+  <circle cx="39" cy="72" r="2" fill="#67E8F9" fill-opacity="0.85"/>
+
+  <!-- Crisp white pointer cursor overlapping lower-right of window -->
+  <g filter="url(#cursorShadow)">
+    <path d="M64 55.5 L64 89.5 L72.8 81.4 L79.2 94.2 C79.8 95.4 81.3 95.9 82.5 95.3 L85.7 93.7 C86.9 93.1 87.4 91.6 86.8 90.4 L80.4 77.7 L92.2 76.6 Z"
+          fill="#FFFFFF" stroke="#0F172A" stroke-opacity="0.18" stroke-width="1.2" stroke-linejoin="round"/>
+  </g>
+</svg>
