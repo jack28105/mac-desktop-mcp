@@ -1,0 +1,40 @@
+{
+  "name": "mac-desktop-mcp",
+  "version": "1.1.0",
+  "description": "Universal macOS desktop control MCP server for Antigravity, Cursor, and Claude Desktop: multi-display screenshots, Accessibility UI tree, mouse/keyboard control, emergency stop, permission onboarding, and native local voice input.",
+  "license": "MIT",
+  "bin": {
+    "mac-desktop-mcp": "./bin/mac-desktop-mcp.js",
+    "mac-desktop-setup": "./bin/setup.js"
+  },
+  "files": [
+    "bin/",
+    "server/",
+    "native/",
+    "plugin/",
+    "scripts/",
+    "README.md",
+    "LICENSE"
+  ],
+  "os": ["darwin"],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build:native": "bash ./scripts/build-universal.sh",
+    "test": "python3 ./scripts/test_mcp.py",
+    "setup": "node ./bin/setup.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "macos",
+    "desktop-control",
+    "computer-use",
+    "antigravity",
+    "cursor",
+    "claude-desktop",
+    "voice-control",
+    "accessibility"
+  ]
+}

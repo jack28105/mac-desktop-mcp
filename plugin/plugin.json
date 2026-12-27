@@ -1,0 +1,11 @@
+{
+  "name": "mac-desktop",
+  "displayName": "Mac Desktop Control",
+  "version": "1.1.0",
+  "description": "Universal macOS desktop automation MCP plugin: multi-display screen capture, Accessibility UI trees, physical emergency stop, permission onboarding, mouse/keyboard/AppleScript control, and native local voice input.",
+  "suggestedPrompts": [
+    "检查我的 Mac 桌面权限、多显示器布局与安全急停状态",
+    "截取当前屏幕并读取前台软件的界面元素",
+    "听我语音说一句指令并帮我操作桌面软件"
+  ]
+}
