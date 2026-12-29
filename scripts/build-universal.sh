@@ -29,6 +29,9 @@ lipo -create \
 rm -f "$OUT_DIR/mac-desktop-helper-arm64" "$OUT_DIR/mac-desktop-helper-x86_64"
 chmod +x "$OUT_DIR/mac-desktop-helper"
 
+echo "Applying ad-hoc code signature for Apple Silicon compatibility..."
+codesign --force --sign - "$OUT_DIR/mac-desktop-helper"
+
 echo "Built Universal Binary:"
 file "$OUT_DIR/mac-desktop-helper"
 lipo -info "$OUT_DIR/mac-desktop-helper"

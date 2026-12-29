@@ -51,6 +51,9 @@ function installAntigravity() {
   fs.copyFileSync(HELPER_BIN, path.join(serverDir, "mac-desktop-helper"));
   fs.chmodSync(path.join(serverDir, "mcp_server.py"), 0o755);
   fs.chmodSync(path.join(serverDir, "mac-desktop-helper"), 0o755);
+  spawnSync("codesign", ["--force", "--sign", "-", path.join(serverDir, "mac-desktop-helper")], {
+    stdio: "ignore",
+  });
 
   const mcpCfg = {
     mcpServers: {
